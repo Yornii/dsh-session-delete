@@ -1,6 +1,6 @@
 {
   "name": "@yornni/dsh-session-delete",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Permanently delete a Session from the DeepSeek Harness sidebar: the row's archive button becomes a delete action with an in-app confirmation, and the Host stops live work, validates the session directory and removes its saved history.",
   "license": "MIT",
   "author": "Yornii",
@@ -22,6 +22,9 @@
     "delete-session"
   ],
   "type": "module",
+  "engines": {
+    "dsh": ">=0.2.2-0 <0.3.0-0"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
